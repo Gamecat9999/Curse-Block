@@ -1,0 +1,17 @@
+name: CurseBlock
+main: com.curseblock.CurseBlock
+version: 1.0
+api-version: 1.20
+commands:
+  blockword:
+    description: Add a word to the block list
+    usage: /blockword <word>
+    permission: curseblock.admin
+  unblockword:
+    description: Remove a word from the block list
+    usage: /unblockword <word>
+    permission: curseblock.admin
+permissions:
+  curseblock.admin:
+    description: Allows managing blocked words
+    default: op
